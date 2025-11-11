@@ -1,0 +1,305 @@
+output of russian_food.txt
+[
+ef stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+shch : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+ef strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+eef stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+gan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+edov : {Medovik is a layered honey cake popular in Russian desserts.}
+olivie : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ef strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+syr : {Syrniki are fried quark pancakes, often served with honey or jam.}
+dovi : {Medovik is a layered honey cake popular in Russian desserts.}
+ors : {Borscht is a beet soup commonly served with sour cream.}
+a : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Kvass is a traditional fermented beverage made from black or rye bread.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+b : {Borscht is a beet soup commonly served with sour cream.; Blini are thin Russian pancakes often served with caviar or sour cream.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+c : {Borscht is a beet soup commonly served with sour cream.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+d : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Medovik is a layered honey cake popular in Russian desserts.}
+e : {Pelmeni are Russian dumplings typically filled with meat.; Pelmeni are Russian dumplings typically filled with meat.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Medovik is a layered honey cake popular in Russian desserts.}
+f : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+g : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+h : {Borscht is a beet soup commonly served with sour cream.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+i : {Pelmeni are Russian dumplings typically filled with meat.; Blini are thin Russian pancakes often served with caviar or sour cream.; Blini are thin Russian pancakes often served with caviar or sour cream.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Syrniki are fried quark pancakes, often served with honey or jam.; Syrniki are fried quark pancakes, often served with honey or jam.; Medovik is a layered honey cake popular in Russian desserts.}
+rni : {Syrniki are fried quark pancakes, often served with honey or jam.}
+k : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Kvass is a traditional fermented beverage made from black or rye bread.; Syrniki are fried quark pancakes, often served with honey or jam.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Medovik is a layered honey cake popular in Russian desserts.}
+l : {Pelmeni are Russian dumplings typically filled with meat.; Blini are thin Russian pancakes often served with caviar or sour cream.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+m : {Pelmeni are Russian dumplings typically filled with meat.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Medovik is a layered honey cake popular in Russian desserts.}
+n : {Pelmeni are Russian dumplings typically filled with meat.; Blini are thin Russian pancakes often served with caviar or sour cream.; Syrniki are fried quark pancakes, often served with honey or jam.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+o : {Borscht is a beet soup commonly served with sour cream.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Medovik is a layered honey cake popular in Russian desserts.}
+p : {Pelmeni are Russian dumplings typically filled with meat.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+r : {Borscht is a beet soup commonly served with sour cream.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Syrniki are fried quark pancakes, often served with honey or jam.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+s : {Borscht is a beet soup commonly served with sour cream.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Kvass is a traditional fermented beverage made from black or rye bread.; Kvass is a traditional fermented beverage made from black or rye bread.; Syrniki are fried quark pancakes, often served with honey or jam.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+t : {Borscht is a beet soup commonly served with sour cream.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+v : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Kvass is a traditional fermented beverage made from black or rye bread.; Medovik is a layered honey cake popular in Russian desserts.}
+y : {Syrniki are fried quark pancakes, often served with honey or jam.}
+z : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Kvass is a traditional fermented beverage made from black or rye bread.}
+eef strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+f strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+rog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+vass : {Kvass is a traditional fermented beverage made from black or rye bread.}
+vie sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+roz : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Borscht is a beet soup commonly served with sour cream.}
+yrn : {Syrniki are fried quark pancakes, often served with honey or jam.}
+syrni : {Syrniki are fried quark pancakes, often served with honey or jam.}
+medov : {Medovik is a layered honey cake popular in Russian desserts.}
+vie sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+e s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ivie : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+nik : {Syrniki are fried quark pancakes, often served with honey or jam.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ovi : {Medovik is a layered honey cake popular in Russian desserts.}
+elmeni : {Pelmeni are Russian dumplings typically filled with meat.}
+roga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+livie sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+olivi : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+troga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+bors : {Borscht is a beet soup commonly served with sour cream.}
+rozhk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+rsc : {Borscht is a beet soup commonly served with sour cream.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+orscht : {Borscht is a beet soup commonly served with sour cream.; Kvass is a traditional fermented beverage made from black or rye bread.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+eef stroganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+troganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+olivie sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Medovik is a layered honey cake popular in Russian desserts.}
+ie sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ozh : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ivie sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ivie  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+beef str : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+trogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eef s : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+piroz : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+stroganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+roganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ozhk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ie salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+shchi : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+ad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+al : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+an : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+e sala : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+f strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Kvass is a traditional fermented beverage made from black or rye bread.}
+ st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+livie sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+be : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+kva : {Kvass is a traditional fermented beverage made from black or rye bread.; Blini are thin Russian pancakes often served with caviar or sour cream.}
+roganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+bo : {Borscht is a beet soup commonly served with sour cream.}
+kash : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+oganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+e  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+yrnik : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ch : {Borscht is a beet soup commonly served with sour cream.; Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+ef strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+med : {Medovik is a layered honey cake popular in Russian desserts.}
+pelmen : {Pelmeni are Russian dumplings typically filled with meat.}
+men : {Pelmeni are Russian dumplings typically filled with meat.}
+f  : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+chi : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+f stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+lmeni : {Pelmeni are Russian dumplings typically filled with meat.}
+syrn : {Syrniki are fried quark pancakes, often served with honey or jam.}
+cht : {Borscht is a beet soup commonly served with sour cream.}
+ stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Medovik is a layered honey cake popular in Russian desserts.}
+rniki : {Syrniki are fried quark pancakes, often served with honey or jam.}
+lmen : {Pelmeni are Russian dumplings typically filled with meat.}
+olivie sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+vie  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ed : {Medovik is a layered honey cake popular in Russian desserts.}
+ee : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ef : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ str : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Pelmeni are Russian dumplings typically filled with meat.}
+en : {Pelmeni are Russian dumplings typically filled with meat.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+piro : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+beef  : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+pelme : {Pelmeni are Russian dumplings typically filled with meat.}
+zhki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ie sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ef stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+oliv : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eef str : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+pelm : {Pelmeni are Russian dumplings typically filled with meat.}
+f strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ha : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+hc : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+hi : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+hk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+irozh : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+niki : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ht : {Borscht is a beet soup commonly served with sour cream.}
+eef  : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+pel : {Pelmeni are Russian dumplings typically filled with meat.}
+iroz : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ie  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ie : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ik : {Syrniki are fried quark pancakes, often served with honey or jam.; Medovik is a layered honey cake popular in Russian desserts.}
+in : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+ovik : {Medovik is a layered honey cake popular in Russian desserts.}
+ir : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+iv : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ie s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eef stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+rnik : {Syrniki are fried quark pancakes, often served with honey or jam.}
+livie salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ka : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+rscht : {Borscht is a beet soup commonly served with sour cream.}
+anof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Syrniki are fried quark pancakes, often served with honey or jam.}
+borsch : {Borscht is a beet soup commonly served with sour cream.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+kv : {Kvass is a traditional fermented beverage made from black or rye bread.}
+vie sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+la : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+sch : {Borscht is a beet soup commonly served with sour cream.}
+dovik : {Medovik is a layered honey cake popular in Russian desserts.}
+li : {Blini are thin Russian pancakes often served with caviar or sour cream.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+lm : {Pelmeni are Russian dumplings typically filled with meat.}
+lad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+beef stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+yrniki : {Syrniki are fried quark pancakes, often served with honey or jam.}
+me : {Pelmeni are Russian dumplings typically filled with meat.; Medovik is a layered honey cake popular in Russian desserts.}
+pir : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+f str : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+e sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eef strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+noff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+bee : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+pirozhk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+medo : {Medovik is a layered honey cake popular in Russian desserts.}
+ni : {Pelmeni are Russian dumplings typically filled with meat.; Blini are thin Russian pancakes often served with caviar or sour cream.; Syrniki are fried quark pancakes, often served with honey or jam.}
+rozh : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+tro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+no : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+beef strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+zhk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+olivie s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+irozhki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+scht : {Borscht is a beet soup commonly served with sour cream.}
+beef stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ stroganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+of : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+og : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+livie  : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ef st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ol : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+elme : {Pelmeni are Russian dumplings typically filled with meat.}
+or : {Borscht is a beet soup commonly served with sour cream.}
+vas : {Kvass is a traditional fermented beverage made from black or rye bread.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ov : {Medovik is a layered honey cake popular in Russian desserts.}
+oz : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+livie sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Pelmeni are Russian dumplings typically filled with meat.}
+pirozhki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+pi : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+ef s : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+vie s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+sha : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+shc : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+livie s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+f stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+gano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+yrni : {Syrniki are fried quark pancakes, often served with honey or jam.}
+iki : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ef  : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+edovi : {Medovik is a layered honey cake popular in Russian desserts.}
+edo : {Medovik is a layered honey cake popular in Russian desserts.}
+rn : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ro : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+beef stroganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+rs : {Borscht is a beet soup commonly served with sour cream.; Blini are thin Russian pancakes often served with caviar or sour cream.}
+livie : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+rogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eef : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+sc : {Borscht is a beet soup commonly served with sour cream.}
+sh : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.; Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ss : {Kvass is a traditional fermented beverage made from black or rye bread.}
+st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+sy : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ini : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+tr : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+troganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+lin : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+bli : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+liv : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+lini : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+kvas : {Kvass is a traditional fermented beverage made from black or rye bread.}
+vie salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+va : {Kvass is a traditional fermented beverage made from black or rye bread.}
+beef stroganof : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+vi : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Medovik is a layered honey cake popular in Russian desserts.}
+hch : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+ stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+off : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+alad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+vie : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+medovik : {Medovik is a layered honey cake popular in Russian desserts.}
+ganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+vik : {Medovik is a layered honey cake popular in Russian desserts.}
+irozhk : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+medovi : {Medovik is a layered honey cake popular in Russian desserts.}
+oga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+meni : {Pelmeni are Russian dumplings typically filled with meat.}
+bor : {Borscht is a beet soup commonly served with sour cream.}
+hchi : {Shchi is a cabbage soup that has been a staple in Russian cuisine for centuries.}
+borsc : {Borscht is a beet soup commonly served with sour cream.}
+ s : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+lme : {Pelmeni are Russian dumplings typically filled with meat.}
+beef : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ivie salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+f s : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+yr : {Syrniki are fried quark pancakes, often served with honey or jam.}
+ef stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+borscht : {Borscht is a beet soup commonly served with sour cream.}
+olivie sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+kas : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+beef st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+zh : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+elm : {Pelmeni are Russian dumplings typically filled with meat.}
+blin : {Blini are thin Russian pancakes often served with caviar or sour cream.}
+syrnik : {Syrniki are fried quark pancakes, often served with honey or jam.}
+syrniki : {Syrniki are fried quark pancakes, often served with honey or jam.}
+kasha : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.}
+orsc : {Borscht is a beet soup commonly served with sour cream.}
+f stroga : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+pirozh : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+asha : {Kasha is a type of porridge made from various grains, such as buckwheat or oats.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+eef strog : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+rsch : {Borscht is a beet soup commonly served with sour cream.}
+eef st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+e salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+eni : {Pelmeni are Russian dumplings typically filled with meat.}
+eef stro : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ivi : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+oli : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+livi : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+rozhki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+pelmeni : {Pelmeni are Russian dumplings typically filled with meat.; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+f stroganoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+beef strogan : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).; Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+ sal : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+ie sa : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+beef strogano : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+hki : {Pirozhki are baked or fried buns stuffed with a variety of fillings, such as meat, cabbage, or potatoes.}
+anoff : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+edovik : {Medovik is a layered honey cake popular in Russian desserts.}
+f st : {Beef Stroganoff is a popular dish of sautéed pieces of beef served in a sauce with smetana (sour cream).}
+elmen : {Pelmeni are Russian dumplings typically filled with meat.}
+olivie salad : {Olivie Salad is a traditional Russian potato salad with peas, carrots, and mayonnaise.}
+]
